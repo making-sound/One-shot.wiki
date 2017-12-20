@@ -56,7 +56,7 @@ voice_stealing 0
 
 ### Notes
 
-- Long samples may take time to load after the patch is run. Wait for the "Ready" toggle to be ticked.
+- Long samples may take time to load after the patch is run. Wait for the "Ready" toggle to become ticked.
 - Polyphony is fixed at 24 voices.
 - Up to 88 stereo samples may be used.
 - Incoming notes are ignored for the "fade_out" duration after an "all notes off" has been triggered.
