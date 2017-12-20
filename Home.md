@@ -8,7 +8,7 @@ One-shot also runs on a Raspberry Pi. More info coming soon.
 
 - [Pd 0.48-0](http://msp.ucsd.edu/software.html) (untested on earlier versions, but may still work)
 - MIDI keyboard
-- Computer with stereo audio output (even works on a Raspberry Pi)
+- Computer with a stereo audio output (even works on a Raspberry Pi)
 
 ### Instructions
 
