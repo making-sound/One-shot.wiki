@@ -1,6 +1,6 @@
 ### What is One-shot?
 
-A simple one-shot sample player triggered by MIDI notes. It is a [Puredata (Pd)](http://www.puredata.info) patch so it will run on Mac, Windows and Linux. Useful for triggering a bunch of sound effects from a MIDI keyboard, amongst other things. Includes safety features such as adjustable debounce and new pitches only to prevent accidental double-triggering, and also all notes off/fade out.
+A simple, minimalist one-shot sample player triggered by MIDI notes. It is a [Puredata (Pd)](http://www.puredata.info) patch so it will run on Mac, Windows and Linux. Useful for triggering a bunch of sound effects from a MIDI keyboard, amongst other things. Includes safety features such as adjustable debounce and new pitches only to prevent accidental double-triggering, and also all notes off/fade out.
 
 One-shot also runs on a Raspberry Pi. More info coming soon.
 
@@ -21,7 +21,7 @@ After downloading and unzipping:
 5. Load patch.
 6. Check the Pd window for error messages.
 
-If you update "keymap.txt" or "settings.txt", reload the patch for the changes to take effect.
+If you update "keymap.txt" or "settings.txt", click "Reload."
 
 ### keymap.txt
 
