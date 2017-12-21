@@ -4,7 +4,7 @@
 
 A free, minimalist one-shot sample player triggered by MIDI notes. It is a [Puredata (Pd)](http://www.puredata.info) patch so it will run on Mac, Windows and Linux. Useful for triggering a folder of sound effects from a MIDI keyboard, amongst other things. Includes safety features such as adjustable debounce and new pitches only to prevent accidental double-triggering, and also all notes off/fade out.
 
-Samples are stored in a folder named `samples`. They are mapped in a text file called `keymap.txt` and settings are stored in `settings.txt`. Since One-shot is configured using only text files, the GUI is not required. In fact, this makes it rather suited to running on a single-board screen-less computer such as a Raspberry Pi. More info on this coming soon.
+Samples are stored in a folder named `samples`. They are mapped in a text file called `keymap.txt` and settings are stored in `settings.txt`. Since One-shot is configured using only text files, the GUI is not required. In fact, this makes it rather well suited to running on a single-board screen-less computer such as a Raspberry Pi. More info on this coming soon.
 
 ### Requirements
 
