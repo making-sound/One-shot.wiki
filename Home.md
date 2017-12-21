@@ -14,7 +14,7 @@ Samples are stored in a folder named `samples`. They are mapped in a text file c
 
 ### Instructions
 
-First install [Pd 0.48-0](http://msp.ucsd.edu/software.html) if you don't already have it. Then [download](https://github.com/making-sound/One-shot/archive/master.zip) and unzip the files.
+First install [Pd](http://msp.ucsd.edu/software.html) if you don't already have it. Then [download](https://github.com/making-sound/One-shot/archive/master.zip) and unzip the files.
 
 1. Place samples in "samples" folder (no spaces in sample file names).
 2. Map MIDI notes to specific samples in the "keymap.txt" file.
