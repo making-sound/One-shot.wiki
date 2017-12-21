@@ -2,9 +2,9 @@
 
 [[img/One-shot-0.1b-screenshot.png|align=center|width=337px|height=350px]]
 
-A simple, minimalist one-shot sample player triggered by MIDI notes. It is a [Puredata (Pd)](http://www.puredata.info) patch so it will run on Mac, Windows and Linux. Useful for triggering a bunch of sound effects from a MIDI keyboard, amongst other things. Includes safety features such as adjustable debounce and new pitches only to prevent accidental double-triggering, and also all notes off/fade out.
+A free, minimalist one-shot sample player triggered by MIDI notes. It is a [Puredata (Pd)](http://www.puredata.info) patch so it will run on Mac, Windows and Linux. Useful for triggering a folder of sound effects from a MIDI keyboard, amongst other things. Includes safety features such as adjustable debounce and new pitches only to prevent accidental double-triggering, and also all notes off/fade out.
 
-One-shot also runs on a Raspberry Pi. More info coming soon.
+Samples are stored in a folder named `samples`. They are mapped in a text file called `keymap.txt` and settings are stored in `settings.txt`. Since One-shot is configured using only text files, the GUI is not required. In fact, it makes it rather suited to running on a single-board screen-less computer such as a Raspberry Pi. More info on this coming soon.
 
 ### Requirements
 
@@ -14,16 +14,16 @@ One-shot also runs on a Raspberry Pi. More info coming soon.
 
 ### Instructions
 
-After downloading and unzipping:
+First install [Pd 0.48-0](http://msp.ucsd.edu/software.html) if you don't already have it. Then [download](https://github.com/making-sound/One-shot/archive/master.zip) and unzip the files.
 
 1. Place samples in "samples" folder (no spaces in sample file names).
 2. Map MIDI notes to specific samples in the "keymap.txt" file.
 3. Adjust options in "settings.txt" file.
-4. Load Pd and setup audio and MIDI (Media menu -> "Audio Settings...", Media menu -> "MIDI settings...") and confirm audio and MIDI works (Media menu -> "Test Audio and MIDI...").
+4. Load Pd and setup audio and MIDI (Media menu -> "Audio Settings...", Media menu -> "MIDI Settings..."), and confirm audio and MIDI works (Media menu -> "Test Audio and MIDI...").
 5. Load patch.
 6. Check the Pd window for error messages.
 
-If you update "keymap.txt" or "settings.txt", or change any samples, click "Reload".
+If you update "keymap.txt" or "settings.txt", or change any samples whilst One-shot is running, click "Reload" or restart the patch.
 
 ### keymap.txt
 
