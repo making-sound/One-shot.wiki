@@ -14,14 +14,14 @@ Samples are stored in a folder named `samples`. They are mapped in a text file c
 
 ### Instructions
 
-First install [Pd](http://msp.ucsd.edu/software.html) if you don't already have it. Then [download](https://github.com/making-sound/One-shot/archive/master.zip) and unzip the files.
+First [download](http://msp.ucsd.edu/software.html) and install Pd if you don't already have it. Then [download](https://github.com/making-sound/One-shot/archive/master.zip) and unzip the One-shot files from the [One-shot GitHub page](https://github.com/making-sound/One-shot).
 
 1. Place samples in "samples" folder (no spaces in sample file names).
 2. Map MIDI notes to specific samples in the "keymap.txt" file.
 3. Adjust options in "settings.txt" file.
-4. Load Pd and setup audio and MIDI (Media menu -> "Audio Settings...", Media menu -> "MIDI Settings..."), and confirm audio and MIDI works (Media menu -> "Test Audio and MIDI...").
-5. Load patch.
-6. Check the Pd window for error messages.
+4. Load Pd and setup audio and MIDI ("Media" menu -> "Audio Settings...", "Media" menu -> "MIDI Settings..."), and confirm audio and MIDI works ("Media" menu -> "Test Audio and MIDI...").
+5. Open patch (file called `One-shot x.x.pd`) in Pd (File menu -> "Open").
+6. The "Ready" toggle box will become ticked when everything has loaded okay. If it doesn't (it may take a while if you have several long samples), check the Pd window for error messages ("Window" menu -> "Pd").
 
 If you update "keymap.txt" or "settings.txt", or change any samples whilst One-shot is running, click "Reload" or restart the patch.
 
