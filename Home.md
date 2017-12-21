@@ -21,7 +21,7 @@ After downloading and unzipping:
 5. Load patch.
 6. Check the Pd window for error messages.
 
-If you update "keymap.txt" or "settings.txt", click "Reload."
+If you update "keymap.txt" or "settings.txt", or change any samples, click "Reload".
 
 ### keymap.txt
 
