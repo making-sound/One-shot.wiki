@@ -31,11 +31,20 @@ keymap.txt defines the mapping between MIDI notes and samples.
 
 Each line has two elements separated by a space: MIDI note number and sample file name. The sample file name must not include any spaces. The sample file will be played when the corresponding note number is received.
 
+Example `keymap.txt` contents:
+```
+60 pings1.aiff
+62 pings2.aiff
+64 pings3.aiff
+65 pings4.aiff
+67 stereo_a.wav
+```
+
 ### settings.txt
 
 Each line contains a setting name and a setting value separated by a space.
 
-Example settings.txt file contents:
+Example `settings.txt` file contents:
 ```
 all_off_key 59
 fade_dur 250
@@ -71,6 +80,8 @@ voice_stealing 0
 - Error messages if keymap.txt or settings.txt have not loaded successfuly.
 - Use readsf~ instead of tabread4~ to avoid large array indexing artifacts?
 - Load duplicate sound files only once.
+- Print progress messages to the Pd window to inform user of patch status when running it remotely from the command line.
+- Add shell script to start the patch with correct audio/MIDI settings on a Raspberry Pi.
 
 ### Wish List
 
